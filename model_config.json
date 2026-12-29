@@ -1,0 +1,19 @@
+{
+    "features": [
+        "inlet",
+        "outlet",
+        "power",
+        "temp_difference",
+        "inlet_avg",
+        "power_avg",
+        "hour_sin",
+        "hour_cos"
+    ],
+    "lookback": 12,
+    "interval": "5min",
+    "target": "inlet",
+    "forecast_minutes": [
+        30,
+        60
+    ]
+}
